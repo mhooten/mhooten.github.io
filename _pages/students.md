@@ -5,15 +5,6 @@ permalink: /students/
 author_profile: true
 ---
 
-Postdocs
-------
-
-1. Justin Van Ee, Postdoc, UT-Austin    
-Research:  Statistical models for spatial ecological processes 
-
-1. Myungsoo Yoo, Postdoc, UT-Austin    
-Research:  Statistical models for animal movement
-
 Students
 ------
 
@@ -25,6 +16,12 @@ Research:  Multistage modeling of marine mammal distribution and space use
 
 Former
 ------
+
+1. Justin Van Ee, Postdoc, UT-Austin    
+Current:  Assistant Professor at University of Hawaii 
+
+1. Myungsoo Yoo, Postdoc, UT-Austin    
+Research:  Assistant Professor at Texas State University 
 
 1. Michael Schwob, PhD Statistics, UT-Austin   
 Current:  Asst. Professor at Virginia Tech
