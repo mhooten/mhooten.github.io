@@ -40,6 +40,8 @@ Papers
 2026
 ------
 
+1. Barth, A.J., L.D. Malcolm, M.B. Hooten, E.J. Buskey, and J.M. Casey. (In Press). Low salinity shifts estuarine phytoplankton toward smaller size classes, while wind and salinity shape microplankton trophic assemblages. Limnology and Oceanography.
+
 1. Yoo, M., B. Ho, A. Feuka, C.B. Leach, L.L. Bailey, and M.B. Hooten. (In Press). Stochastic integro-differential models for animal trajectories. Journal of Agricultural, Biological, and Environmental Statistics.
 
 1. Barreto, D.W. and M.B. Hooten. (In Press). Recursive adaptive importance sampling with optimal replenishment. Bayesian Analysis. 
